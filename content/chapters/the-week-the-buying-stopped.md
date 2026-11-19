@@ -145,6 +145,17 @@ Keith Gill had bet on the retailer surviving. Gabe Plotkin had bet against it. R
   narration: "**The same question.** Representative Patrick McHenry asked Tenev whether anyone on the witness panel had pressured Robinhood to stop buying while allowing selling. Tenev told McHenry: “Not at all. Zero pressure from anyone.” He named his clearing subsidiary’s president as the decision maker and deposit requirements as the reason. By the hearing, Tenev said Robinhood had raised $3.4 billion in additional capital to let customers resume normal trading, including in the stocks it had restricted."
   duration: 12
 
+- shot: still-explaining
+  view: graph
+  focus: gamestop-short-squeeze
+  time: "2021-02-18"
+  reveal: [gamestop-short-squeeze, keith-gill, gamestop, melvin-capital, robinhood, nscc, citadel-securities, retail-investors]
+  reveal_claims: [gamestop-short-squeeze#c3, gamestop-short-squeeze#c4, gamestop-short-squeeze#c5, gamestop-short-squeeze#c7, robinhood-trading-restrictions-2021#c4, gamestop-short-squeeze#c16]
+  overlay: {kind: quote, source: hfsc-2021-02-18-gill-testimony, quote: "As for what happened in January, others will have to explain it.", caption: "Keith Gill, testimony to the U.S. House of Representatives, 18 February 2021"}
+  narration: "**Others will explain.** At the same House hearing in February, Gill recalled visiting family in Brockton for the holidays after GameStop passed $20 in December; he already considered his investment a success: “The money would go such a long way for us.” He acknowledged that others had lost money and welcomed the committee’s examination of how the market worked. “As for what happened in January, others will have to explain it.” He remained invested in GameStop and supported individuals’ right to invest in what they wanted, when they wanted."
+  explore: true
+  duration: 11
+
 - shot: a-different-bill
   view: graph
   focus: robinhood-financial
@@ -214,16 +225,6 @@ Keith Gill had bet on the retailer surviving. Gabe Plotkin had bet against it. R
   overlay: {kind: quote, source: ca11-2024-06-26-guzman-v-robinhood, quote: "we need not decide whether Plaintiffs plausibly alleged an agreement", caption: "U.S. Court of Appeals for the Eleventh Circuit, Guzman v. Robinhood, 26 June 2024"}
   narration: "**In court.** Investors who said they sold at deflated prices alleged that Robinhood and Citadel Securities agreed to restrict buying to drive prices down and protect Citadel’s short positions; they said Robinhood depended on Citadel’s payments. The defendants rejected that allegation, saying Robinhood acted independently to reduce volatility and collateral requirements. The Eleventh Circuit upheld dismissal of state-law claims against Robinhood on 10 August 2023: its contract allowed restrictions, and it had no duty to prevent purely economic loss. On 26 June 2024, in Circuit Judge Branch’s opinion, the court upheld dismissal of the antitrust claim because investors had not plausibly alleged harm to competition in their defined markets; the court left undecided whether they had plausibly alleged an agreement."
   duration: 13
-
-- shot: still-explaining
-  view: graph
-  focus: gamestop-short-squeeze
-  reveal: [gamestop-short-squeeze, keith-gill, gamestop, melvin-capital, robinhood, nscc, citadel-securities, retail-investors]
-  reveal_claims: [gamestop-short-squeeze#c3, gamestop-short-squeeze#c4, gamestop-short-squeeze#c5, gamestop-short-squeeze#c7, robinhood-trading-restrictions-2021#c4, gamestop-short-squeeze#c16]
-  overlay: {kind: quote, source: hfsc-2021-02-18-gill-testimony, quote: "As for what happened in January, others will have to explain it.", caption: "Keith Gill, testimony to the U.S. House of Representatives, 18 February 2021"}
-  narration: "**Others will explain.** Testifying in February, Gill recalled visiting family in Brockton for the holidays after GameStop passed $20 in December; he already considered his investment a success: “The money would go such a long way for us.” He acknowledged that others had lost money and welcomed the committee’s examination of how the market worked. “As for what happened in January, others will have to explain it.” He remained invested in GameStop and supported individuals’ right to invest in what they wanted, when they wanted."
-  explore: true
-  duration: 11
 ```
 
 The [[gamestop-short-squeeze|GameStop surge]] left investors seeking answers in Congress and in court.
